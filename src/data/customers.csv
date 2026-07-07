@@ -1,0 +1,6 @@
+customer_id,name,email,city,phone
+1, Hari ,HARI@GMAIL.COM, New York ,1234567890
+2,Ravi,ravi@yahoo.com,Chicago,
+3,Sita,SITA@GMAIL.COM,Dallas,9876543210
+4,Ravi,ravi@yahoo.com,Chicago,
+5,,wrongemail,Boston,5555555555
