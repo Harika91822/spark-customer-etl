@@ -46,6 +46,21 @@ Clean customer records with:
 - Null handling
 - Email validation status
 
+## Project Structure
+
+```text
+spark-customer-etl
+│
+├── src
+│   ├── CustomerETL.scala
+│   └── data
+│       └── customers.csv
+│
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
 ## Author
 
 Harika
