@@ -60,7 +60,25 @@ spark-customer-etl
 ├── LICENSE
 └── .gitignore
 ```
+## Features
 
+- Read CSV files
+- Remove duplicate records
+- Trim whitespace from text fields
+- Normalize email addresses
+- Handle missing values
+- Validate email format
+- Generate clean customer dataset
+
+## Skills Demonstrated
+
+- Apache Spark
+- Scala
+- Spark SQL
+- Data Cleaning
+- ETL Development
+- Data Validation
+- DataFrame Transformations
 ## Author
 
 Harika
